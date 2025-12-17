@@ -1,0 +1,679 @@
+:root {
+	/* Font family */
+	--wpc-icons: wpsqsicl_icons;
+
+	/* font Weights */
+	--wpc-font-normal: 400;
+	--wpc-font-bold: 600;
+	--wpc-font-bolder: 700;
+
+	/* color variables */
+	--wpc-white: #fff;
+	--wpc-background: #F1F5F9;
+	--wpc-button-hover: #F8FAFC;
+	--wpc-menu-active: #E2E8F0;
+	--wpc-button-text: #0F172A;
+	--wpc-menu-button: #475569;
+	--wpc-description: #aaa;
+	--wpc-error: #be2b2b;
+	--wpc-wp-primary: #2271b1;
+
+	/* Breakpoints */
+	--wpc-screen-large: 1200px;
+	--wpc-screen-small: 768px;
+
+	/* spacing variables */
+	--wpc-spacing-small: 0.3125rem;
+	/* 5px */
+	--wpc-spacing-medium: 0.625rem;
+	/* 10px */
+
+	/* icons */
+	--wpc-angle-down: "\e9d8";
+	--wpc-refresh: "\e905";
+	--wpc-trash: "\e902";
+	--wpc-reset: "\e9d9";
+	--wpc-menu-icon: "\e9dc";
+	--wpc-close: "\e9da";
+	--wpc-add-new: "\e9db";
+}
+
+body.wpsqsicl__page__configration #wpcontent {
+	padding-left: 0;
+}
+
+/* Buttons */
+.wpsqsicl_btn-secondary {
+	background-color: var(--wpc-white);
+	border-color: #cbd5e1;
+	color: #1e293b;
+	border-radius: var(--wpc-spacing-small);
+	border-width: 1px;
+	cursor: pointer;
+	font-weight: var(--wpc-font-bold);
+	padding: 0.5rem 0.75rem;
+	/* 8px 12px */
+	line-height: 1em;
+}
+
+.wpsqsicl_btn-secondary:hover {
+	background-color: var(--wpc-button-hover);
+}
+
+.wpsqsicl_btn::after,
+.wpsqsicl_btn::before {
+	font-family: var(--wpc-icons);
+}
+
+.wpsqsicl_btn::before {
+	margin-right: var(--wpc-spacing-small);
+}
+
+.wpsqsicl_btn-secondary.wpsqsicl_delete__btn {
+	color: var(--wpc-error);
+}
+
+.wpsqsicl_btn-secondary.wpsqsicl_delete__btn:hover {
+	color: var(--wpc-white);
+	background-color: var(--wpc-error);
+	border-color: var(--wpc-error);
+}
+
+.wpsqsicl_delete__btn:hover {
+	color: var(--wpc-error);
+}
+
+.wpsqsicl_delete__btn::before {
+	content: var(--wpc-trash);
+	font-weight: var(--wpc-font-normal);
+}
+
+.wpsqsicl_refresh__btn::before {
+	content: var(--wpc-refresh);
+}
+
+.wpsqsicl_btn__reset::before {
+	content: var(--wpc-reset);
+}
+
+.wpsqsicl_button--add-new::before {
+	content: var(--wpc-add-new);
+}
+
+.wpsqsicl_button__mobile-nav--open {
+	display: none;
+	background: none;
+	border: none;
+	font-size: 1.5rem;
+	padding: var(--wpc-spacing-medium);
+	cursor: pointer;
+}
+
+.wpsqsicl_button__mobile-nav--open::before {
+	content: var(--wpc-menu-icon);
+}
+
+.wpsqsicl_menu__btn__icon {
+	font-size: 1rem;
+}
+
+.wpsqsicl_post_list_buttons {
+	display: flex;
+	column-gap: 0.75rem;
+	/* 12px */
+}
+
+.wpsqsicl_height--120 {
+	height: 7.5rem;
+	/* 120px */
+	;
+}
+
+.wpsqsicl_table__action__buttons {
+	padding: var(--wpc-spacing-small);
+}
+
+.wpsqsicl_mobile__menu-button--close {
+	display: none;
+	position: absolute;
+	right: 1.5rem;
+	font-size: 1.25rem;
+}
+
+/* Buttons End */
+
+/* Notifications start*/
+.wpsqsicl_notification.notice {
+	margin: 0;
+}
+
+/* Notifications end*/
+
+.wpsqsicl_container {
+	background-color: var(--wpc-background);
+}
+
+.wpsqsicl_container__grid {
+	padding: 2rem;
+	/* 32 */
+	display: grid;
+	grid-template-areas: "sidebar content-area";
+	grid-template-columns: 2fr 10fr;
+	column-gap: 1rem;
+	/* 16px */
+}
+
+/* Main Sidebar */
+.wpsqsicl_sidebar--main {
+	grid-area: sidebar;
+}
+
+/* WPSQR Site Cleaner Premium Card & Main Navigation */
+.wpsqsicl_main__sidebar__nav,
+.wpsqsicl_premium__card {
+	position: sticky;
+	top: 4rem;
+	/* 64px */
+	background-color: var(--wpc-background);
+}
+
+.wpsqsicl_main__sidebar__header {
+	padding: 0 0.75rem;
+	/* 12px */
+	margin-bottom: 1.5rem;
+	/* 24px */
+}
+
+.wpsqsicl_main__sidebar__title {
+	font-size: 1.5rem;
+	line-height: 1.26;
+	margin-top: 0;
+}
+
+.wpsqsicl_logo_link {
+	text-decoration: none;
+}
+
+.wpsqsicl_menu__btn {
+	background-color: var(--wpc-background);
+	border: none;
+	cursor: pointer;
+	padding: 0.5rem 0.75rem;
+	/* 8px 12px */
+	width: 100%;
+	text-align: left;
+	font-weight: var(--wpc-font-bolder);
+	border-radius: var(--wpc-spacing-small);
+	color: var(--wpc-menu-button);
+}
+
+.wpsqsicl_menu--btn--text {
+	display: flex;
+	column-gap: 0.5rem;
+	/* 8px */
+}
+
+.wpsqsicl_menu__btn:hover {
+	background-color: var(--wpc-button-hover);
+	color: var(--wpc-button-text);
+}
+
+.wpsqsicl_menu__btn:focus {
+	box-shadow: 0 0 0 1px var(--wpc-white), 0 0 0 3px var(--wpc-wp-primary);
+}
+
+.wpsqsicl_btn--expandable {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.wpsqsicl_btn--expandable::after {
+	content: var(--wpc-angle-down);
+	transition: transform 0.5s ease;
+}
+
+.wpsqsicl_btn--expandable[aria-expanded="true"]::after {
+	transform: rotate(-180deg);
+}
+
+.wpsqsicl_btn--active {
+	background-color: var(--wpc-menu-active);
+}
+
+.wpsqsicl_sidebar__submenu {
+	margin-top: var(--wpc-spacing-small);
+}
+
+.wpsqsicl_submenu--visible {
+	display: block;
+}
+
+.wpsqsicl_submenu__item {
+	padding-left: 1.5rem;
+	/* 24px */
+}
+
+/* Sub Menu Grand */
+
+/* Content Area Start*/
+.wpsqsicl_content_area {
+	grid-area: content-area;
+	display: grid;
+	grid-template-areas: "content sidebar-right";
+	grid-template-columns: 9fr 4fr;
+	column-gap: 1rem;
+	/* 16px */
+}
+
+.wpsqsicl_content_pages {
+	grid-area: content;
+	background-color: var(--wpc-white);
+	border-radius: var(--wpc-spacing-medium);
+	padding: 1.25rem;
+	/* 20px */
+}
+
+.wpsqsicl_configuration__title {
+	font-weight: var(--wpc-font-bolder);
+}
+
+/* Table Design Start*/
+
+/* Table start */
+/* Container for the entire table */
+.wpsqsicl_table__container {
+	display: grid;
+	/* Uses grid layout for the container */
+	;
+}
+
+/* Wrapper for the logs table */
+.wpsqsicl_table__wrapper--logs {
+	border: 1px solid var(--wpc-description);
+	/* Adds a border with a color variable */
+	border-radius: var(--wpc-spacing-medium);
+	/* Rounds the corners with a small spacing variable */
+	margin: 0.75rem 0;
+	/* 12px 0 */
+	max-height: 500px;
+	overflow: hidden;
+	/* Hides any overflow content */
+	overflow-y: auto;
+}
+
+.wpsqsicl_table--logs thead {
+	position: sticky;
+	top: 0;
+	z-index: 2;
+	background-color: var(--wpc-white);
+}
+
+/* General table styles */
+.wpsqsicl_table {
+	border-collapse: collapse;
+	/* Collapses the borders of the table cells */
+	;
+}
+
+/* Row styles for the table */
+.wpsqsicl_logs__table__row {
+	display: grid;
+	/* Uses grid layout for the rows */
+	grid-template-columns: repeat(2, 1fr);
+	/* Defines two columns with a 1:3 ratio */
+	;
+}
+
+/* Styles for both table cells and headers */
+.wpsqsicl_table__cell,
+.wpsqsicl_table__header {
+	border-bottom: 1px solid var(--wpc-description);
+	/* Adds a bottom border with a color variable */
+	text-align: left;
+	/* Aligns text to the left */
+	;
+}
+
+/* Styles specifically for table cells */
+.wpsqsicl_table__cell {
+	padding: 0.5rem 0.75rem;
+	/* 8px 12px */
+	/* Adds padding using spacing variables */
+	;
+}
+
+/* Styles specifically for table headers */
+.wpsqsicl_table__header {
+	padding: 0.75rem;
+	/* 12px */
+}
+
+/* Removes bottom border for the last row of table cells */
+.wpsqsicl_table__row:last-child .wpsqsicl_table__cell {
+	border-bottom: 0;
+	/* Removes the bottom border for the last row */
+	;
+}
+
+/* Logs Table end */
+
+/* Wrapper for tables */
+.wpsqsicl_table__wrapper {
+	position: relative;
+	border: 1px solid var(--wpc-description);
+	border-radius: var(--wpc-spacing-medium);
+	overflow: hidden;
+	padding: var(--wpc-spacing-medium);
+	min-height: 7.5rem;
+	/* 120px */
+	;
+}
+
+/* Modifier for dashed border with 2px width */
+.wpsqsicl_table__wrapper.wpsqsicl_border--dashed--2 {
+	border-style: dashed;
+	border-width: 2px;
+}
+
+/* Table pre-loader start */
+.wpsqsicl_table__wrapper::before {
+	display: none;
+	content: "";
+	position: absolute;
+	top: 50%;
+	right: 50%;
+	margin-top: -2.25rem;
+	margin-right: -2.25rem;
+	width: 3.5rem;
+	/* 56px */
+	height: 3.5rem;
+	/* 56px */
+	border: 0.5rem solid var(--wpc-menu-active);
+	border-top: 0.5rem solid var(--wpc-wp-primary);
+	border-radius: 50%;
+	animation: spin 2s linear infinite;
+}
+
+.wpsqsicl_loader_before::before {
+	display: block;
+}
+
+/* Keyframes for spin animation */
+@keyframes spin {
+
+	/* Initial state of the animation (at 0% of the duration) */
+	0% {
+		transform: rotate(0deg);
+		/* No rotation */
+	}
+
+	/* Final state of the animation (at 100% of the duration) */
+	100% {
+		transform: rotate(360deg);
+		/* Full 360-degree rotation */
+	}
+}
+
+/* Table pre-loader end */
+
+/* Table Design End*/
+
+/* Settings Section Start*/
+.wpsqsicl_settings__form__options {
+	display: grid;
+	grid-template-columns: 3fr 9fr;
+	column-gap: 0.5rem;
+	/* 8px */
+	margin: 1.25rem 0;
+	/* 20px 0 */
+}
+
+.wpsqsicl_settings__options__title__label {
+	font-weight: var(--wpc-font-bold);
+}
+
+.wpsqsicl_settings__options__title__label::after {
+	content: " :";
+}
+
+.wpsqsicl_settings__options__checkbox__item label {
+	cursor: pointer;
+}
+
+.wpsqsicl_settings__options__description {
+	font-size: 0.75rem;
+	color: var(--wpc-description);
+	margin: 0;
+}
+
+.wpsqsicl_settings__options__option__list {
+	display: grid;
+	grid-template-columns: 1fr;
+	row-gap: var(--wpc-spacing-medium);
+}
+
+/* Remove top margin from lists and checkboxes in settings */
+.wpsqsicl_settings__options__checkbox__list,
+.wpsqsicl_settings__options__option__list input[type="checkbox"] {
+	margin-top: 0;
+}
+
+/* Select elements inside settings options */
+.wpsqsicl_settings__options__option__list .wpsqsicl_select {
+	max-width: 100%;
+}
+
+/* Style for horizontal rule */
+.wpsqsicl_form__divider {
+	margin: var(--wpc-spacing-medium) 0;
+}
+
+/* Settings Section End*/
+
+/* Logs Section Start */
+.wpsqsicl_log__date,
+.wpsqsicl_log__time {
+	font-weight: var(--wpc-font-bold);
+}
+
+.wpsqsicl_log__time {
+	font-size: 0.75rem;
+	color: var(--wpc-description);
+}
+
+/* Logs Section End */
+
+/* Sidebar Right Start*/
+.wpsqsicl_settings__sidebar--right {
+	grid-area: sidebar-right;
+}
+
+/* WPSQR Site Cleaner Premium Start*/
+.wpsqsicl_premium__card {
+	background-color: var(--wpc-white);
+	padding: 1.25rem;
+	/* 20px */
+	border-radius: var(--wpc-spacing-medium);
+}
+
+/* WPSQR Site Cleaner Premium End*/
+
+/* Sidebar Right End*/
+
+/* Offcanvas/popUp styling  start*/
+
+.wpsqsicl_offcavas__wrapper {
+	display: none;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(0, 0, 0, 0.8);
+	z-index: 99;
+	overflow: auto;
+}
+
+.wpsqsicl_offcavas {
+	background-color: var(--wpc-white);
+	max-width: 650px;
+	margin: 5rem auto 0;
+	padding: 1.25rem;
+	border-radius: 0.5rem;
+	position: relative;
+	overflow-y: auto;
+}
+
+.wpsqsicl_offcanvas--close {
+	position: absolute;
+	top: 10px;
+	right: 15px;
+	font-size: 28px;
+	cursor: pointer;
+}
+
+.wpsqsicl_offcanvas--close:hover,
+.wpsqsicl_offcanvas--close:focus {
+	color: var(--wpc-description);
+}
+
+/* URL Form Redirect  start */
+.wpsqsicl_form-group {
+	margin-bottom: 1rem;
+}
+
+.wpsqsicl_form-group label {
+	display: block;
+	margin-bottom: 5px;
+}
+
+.wpsqsicl_form-group input {
+	width: 100%;
+	padding: 0.5rem;
+	border-radius: 0.25rem;
+}
+
+/* URL Form Redirect  end */
+
+/* Offcanvas/popUp styling  End*/
+
+/* General Styling Starts */
+
+/* Hide elements */
+.wpsqsicl_d__none {
+	display: none;
+}
+
+/* Display elements as block */
+.wpsqsicl_d__block {
+	display: block;
+}
+
+/* Center elements using flexbox */
+.wpsqsicl_d__flex--center--center {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+/* Set elements to full width */
+.wpsqsicl_full-width {
+	width: 100%;
+}
+
+/* Utility Classes for Justifying Content */
+
+/* Aligns content to the right in a grid */
+.wps_justify__right {
+	justify-self: end;
+}
+
+/* Aligns content to the left in a grid */
+.wps_justify__left {
+	justify-self: start;
+}
+
+.wpsqsicl_button--error-bg {
+	background: var(--wpc-error) !important;
+	border-color: var(--wpc-error) !important;
+	color: var(--wpc-white) !important;
+}
+
+/* General Styling End */
+
+/* Media Query for screens with a maximum width of 1200px */
+@media screen and (max-width: 1200px) {
+
+	/* Adjusts the grid layout of the content area */
+	.wpsqsicl_content_area {
+		/* Stacks the content and right sidebar areas vertically */
+		grid-template-areas:
+			"content"
+			"sidebar-right";
+
+		/* Sets both content and right sidebar areas to occupy full width */
+		grid-template-columns: 1fr;
+
+		/* Adds vertical spacing between the content and right sidebar areas */
+		row-gap: 1rem;
+		/* 16px */
+	}
+}
+
+/* Media Query for screens with a maximum width of 767px */
+@media screen and (max-width: 767px) {
+	.wpsqsicl_container__grid {
+		/* Stacks the content and right sidebar areas vertically */
+		grid-template-areas:
+			"sidebar"
+			"content-area";
+
+		/* Sets both content-area and sidebar to occupy full width */
+		grid-template-columns: 1fr;
+		padding: 0;
+	}
+
+	.wpsqsicl_sidebar--main {
+		height: 3rem;
+		position: relative;
+		top: 0;
+		z-index: 10;
+		background-color: var(--wpc-white);
+		display: flex;
+		align-items: center;
+	}
+
+	.wpsqsicl_button__mobile-nav--open {
+		display: block;
+	}
+
+	.wpsqsicl_main__sidebar__nav {
+		display: none;
+		position: absolute;
+		top: 0;
+		left: 0;
+		right: 0;
+		height: 100vh;
+		z-index: 20;
+		padding: 1.5rem 0.75rem;
+		overflow-y: auto;
+	}
+
+	.wpsqsicl_main__sidebar__nav.wpsqsicl_menu--visible {
+		display: block;
+	}
+
+	.wpsqsicl_mobile__menu-button--close {
+		display: block;
+	}
+
+	.wpsqsicl_content_area {
+		padding: 1rem;
+	}
+
+	/* offcanvas on mobile */
+	.wpsqsicl_offcavas {
+		max-width: calc(100% - 50px);
+	}
+}
